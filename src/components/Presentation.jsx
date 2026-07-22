@@ -53,7 +53,7 @@ const Presentation = () => {
           size="small"
           sx={{ alignSelf: "flex-start", mt: 1 }}
           component="a"
-          href="/AlcarazCv.pdf"
+          href="/AlcarazSofia_programadoraJr_Cv.pdf"
           download
         >
           Descargar CV
