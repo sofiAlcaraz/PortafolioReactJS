@@ -143,6 +143,13 @@ const cards = [
       "En el backend se incorporaron las siguientes herramientas: Nodemon, ESLint, Dotenv, Husky y CORS. En el frontend se incorporaron: MUI (Material UI), ESLint y React Router DOM.",
     url: "https://github.com/sofiAlcaraz/RepoAcademiaForIt",
   },
+    {
+    id: 22,
+    title: "TalentoLab-Testing (Excel, Jira, Zephyr)",
+    description:
+      "En este archivo pueden encontrar un Excel con una entrega demostrando mis habilidades de Testing manual.",
+    url: "https://docs.google.com/spreadsheets/d/1_Uo2aczYwADtyy8UBs3ZLzzF7pIogI9M12tz5EhUNR0/edit?usp=sharing",
+  },
 ];
 
 const Projects = () => {
