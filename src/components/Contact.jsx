@@ -2,6 +2,7 @@ import { Box, Button, Typography } from "@mui/material";
 import LocationOnIcon from "@mui/icons-material/LocationOn";
 import EmailIcon from "@mui/icons-material/Email";
 import VideoAvatar from "./VideoAvatar";
+import LinkedInIcon from '@mui/icons-material/LinkedIn';
 
 const Contact = ({ mode }) => {
   return (
@@ -35,9 +36,19 @@ const Contact = ({ mode }) => {
           >
             sofiialcaraz16@gmail.com
           </Button>
+            <Button
+            variant="text"
+            size="small"
+            target="_blank"
+            href="https://www.linkedin.com/in/sofia-alcaraz/"
+            startIcon={<LinkedInIcon />}
+          >
+            Linkedin
+          </Button>
           <Button
             variant="text"
             size="small"
+            target="_blank"
             href="https://www.google.com/maps?q=-34.6037,-58.3816"
             startIcon={<LocationOnIcon />}
           >
