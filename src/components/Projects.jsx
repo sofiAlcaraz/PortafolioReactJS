@@ -143,6 +143,14 @@ const cards = [
       "En el backend se incorporaron las siguientes herramientas: Nodemon, ESLint, Dotenv, Husky y CORS. En el frontend se incorporaron: MUI (Material UI), ESLint y React Router DOM.",
     url: "https://github.com/sofiAlcaraz/RepoAcademiaForIt",
   },
+  {
+    id: 22,
+    title:
+      "Proyecto e-commerce (React.js, ImgBB Api, Firebase(NoSQL), Firestore, MUI   )",
+    description:
+      "Aplicación web responsiva (mobile-first) desarrollada con React (hooks, Context API, React Router), Styled Components y Bootstrap. Incluye autenticación de usuarios, CRUD completo de productos, consumo de APIs (ImgBB para imágenes), base de datos en Firebase/Firestore y despliegue en Vercel",
+    url: "https://github.com/sofiAlcaraz/c-react",
+  },
 ];
 
 const Projects = () => {
