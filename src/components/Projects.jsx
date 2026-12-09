@@ -152,10 +152,11 @@ const cards = [
   },
   {
     id: 23,
-    title: "Proyecto CRUD de tareas (React.js/ Node.js y Express)",
+    title:
+      "Proyecto e-commerce (React.js, Firebase(NoSQL), Firestore, ImgBB Api )",
     description:
-      "En el backend se incorporaron las siguientes herramientas: Nodemon, ESLint, Dotenv, Husky y CORS. En el frontend se incorporaron: MUI (Material UI), ESLint y React Router DOM.",
-    url: "https://github.com/sofiAlcaraz/RepoAcademiaForIt",
+      "Aplicación web responsiva (mobile-first) desarrollada con React (hooks, Context API, React Router), Styled Components y Bootstrap. Incluye autenticación de usuarios, CRUD completo de productos, consumo de APIs (ImgBB para imágenes), base de datos en Firebase/Firestore y despliegue en Vercel.",
+    url: "https://github.com/sofiAlcaraz/c-react",
   },
 ];
 
