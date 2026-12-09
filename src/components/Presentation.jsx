@@ -34,7 +34,7 @@ const Presentation = () => {
         }}
       >
         <Typography variant="h3" align="justify">
-          Hola, soy sofi
+          Sofia Alcaraz
         </Typography>
         <Typography variant="h4" align="justify">
           Desarrolladora Full Stack
@@ -53,7 +53,7 @@ const Presentation = () => {
           size="small"
           sx={{ alignSelf: "flex-start", mt: 1 }}
           component="a"
-          href="/AlcarazCv.pdf"
+          href="/AlcarazSofiaCv.pdf"
           download
         >
           Descargar CV
